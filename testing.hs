@@ -1,0 +1,1 @@
+rev (x:xs)= x : rev xs
